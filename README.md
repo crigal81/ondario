@@ -1,4 +1,9 @@
 # Ondario
-Enlace corto: https://crigal81.github.io/ondario/ abre la aplicación, que está en https://crigal81.github.io/aplicaciones/ondario/app/
+Lee, edita y graba los canales de una radio por Bluetooth o por cable, desde el computador o el celular.
 
-El código y las descargas están en https://github.com/crigal81/aplicaciones. Contacto: crigal@gmail.com
+- Sitio: https://ondario.cl/
+- Aplicación web (Chrome o Edge): https://ondario.cl/app/
+
+Contacto: crigal@gmail.com
+
+Software libre, con licencia GPL 3.0 o posterior (LICENCIA.txt), sin garantía. Se basa en parte en [CHIRP](https://chirpmyradio.com), de Dan Smith y colaboradores.
